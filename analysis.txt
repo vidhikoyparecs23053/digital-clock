@@ -1,0 +1,5 @@
+1. Purpose and Scope
+
+What is the primary use case for the digital clock? (e.g., wall-mounted display, mobile app, embedded system)
+
+Is this clock intended for home, office, public spaces, or industrial use?
