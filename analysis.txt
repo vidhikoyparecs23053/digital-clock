@@ -3,3 +3,17 @@
 What is the primary use case for the digital clock? (e.g., wall-mounted display, mobile app, embedded system)
 
 Is this clock intended for home, office, public spaces, or industrial use?
+2. Design Preferences
+
+Do you have a preferred style or aesthetic? (e.g., minimalist, retro, futuristic)
+
+Should the clock display be analog-style or purely digital?
+3. Core Features
+
+What time format is required? (12-hour / 24-hour)
+
+Should it support multiple time zones?
+
+Does it need alarm functionality?
+
+Should it sync automatically with the internet or GPS for accuracy?
